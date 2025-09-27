@@ -1,0 +1,25 @@
+{
+  "title": "Starfall Showdown",
+  "artist": "Idol Unit β",
+  "bpm": 120,
+  "offsetMs": 0,
+  "characterImage": "assets/images/rumi.png",
+  "notes": [
+    { "t": 1000, "lane": 0 },
+    { "t": 1500, "lane": 1 },
+    { "t": 2000, "lane": 2 },
+    { "t": 2500, "lane": 3 },
+    { "t": 3000, "lane": 0 },
+    { "t": 3250, "lane": 1 },
+    { "t": 3500, "lane": 2 },
+    { "t": 3750, "lane": 3 },
+    { "t": 4000, "lane": 0 },
+    { "t": 4300, "lane": 2 },
+    { "t": 4600, "lane": 1 },
+    { "t": 4900, "lane": 3 },
+    { "t": 5200, "lane": 0 },
+    { "t": 5500, "lane": 1 },
+    { "t": 5800, "lane": 2 },
+    { "t": 6100, "lane": 3 }
+  ]
+}
